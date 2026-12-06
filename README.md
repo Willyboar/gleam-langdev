@@ -41,6 +41,7 @@ A curated collection of programming languages, compilers, interpreters, and lang
 - **[example-lisp-interpreter](https://github.com/gleam-lang/example-lisp-interpreter)** — The official Gleam team's tree-walking Lisp interpreter example
 - **[glisp](https://github.com/APConduct/glisp)** — A Lisp interpreter with a REPL, published as a Hex package
 - **[gig](https://github.com/schurhammer/gig)** — A Gleam compiler written in Gleam that compiles Gleam source to C
+- **[ToyLang](https://github.com/AstraBert/toylang)** — A small, evolving language developed for learning purposes. Runs with an interpreter or compiles to binary through QBE and `cc`
 
 ## Lexers
 
